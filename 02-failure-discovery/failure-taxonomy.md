@@ -1,12 +1,14 @@
 # Failure Taxonomy · Ascend IQ
 
-Paste the markdown from the Module 2 Lab Guide (Activity 2) over this file, or upload the downloaded `failure-taxonomy.md` in its place, then commit.
-
 ## Top 3 Prioritized Failures
 
 | Rank | Failure | Trust Tag | Frequency | Severity |
 |---|---|---|---|---|
+| 1 | Outdated Pricing | #HALLUCINATION | 4/20, HIGH | P0 |
+| 2 | Incorrect Competitor Analysis  | #HALLUCINATION | 5/20, HIGH | P0 |
+| 3 | Unconfirmed Speaker Information | #HALLUCINATION | 5/20, HIGH | P2 |
 
 ## #1 Risk · Business Impact
 
-_This failure matters because [technical error] results in [business impact]._
+This failure matters because displaying the incorrect subscription pricing results in customers paying the lower amount displayed, or customers being charged a different amount then what they signed up for, and reputational damage causing loss of newly acquired users. 
+
